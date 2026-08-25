@@ -1,9 +1,9 @@
- BEGIN JOB WFL/ADC/LCSOCB/STATISTICS;                                             10000000
+ BEGIN JOB WFL/SAMPLE/SAMPLEDB/STATISTICS;                                             10000000
  TASK T1, T2;                                                                     10000100
  MYSELF(STATION=MYSELF(SOURCESTATION));                                           10000200
                                                                                   10000300
- PROCESS RUN OBJECT/DUMPAUDIT/ESTADISTICAS/LCSOCB[T1];                            10000400
-   AX="9079";                                                                     10000450
+ PROCESS RUN OBJECT/DUMPAUDIT/STATISTICS/SAMPLEDB[T1];                            10000400
+   AX="0101";                                                                     10000450
                                                                                   10000500
  T2(TASKVALUE=T1(MIXNUMBER));                                                     10000600
  RUN *OBJECT/COMMANDS[T2];                                                        10000700
