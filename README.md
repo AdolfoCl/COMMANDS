@@ -4,13 +4,14 @@ ClearPath MCP automatic commands on multiple wait for files
 
 How to find files, only the names on a determined pack:
 
-´´´
+```
     FILE (USERCODE)LB/=/LIBNAME/= ON PACKNAME {sh name}
-´´´
+```
 
-´´´
+```
   RUN COMMANDS;TASKVALUE=<MIX>;FILE COMANDOS=ARC/...;
-´´´
+```
+
 ## Getting the sources off the MCP machine
 
 `control_batfiles.bat` drives FTP through `control_getfiles`, which is not tracked:
